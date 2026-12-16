@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mafia Akram | Mathematics · Python · Databases</title>
+<meta name="description" content="Portfolio of Mafia Akram, BS Mathematics student at CASPAM, Bahauddin Zakariya University, Multan. Turning mathematical reasoning into working software with Python and SQL.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mafia Akram | Mathematics">
+<meta property="og:description" content="BS Mathematics student at CASPAM, BZU Multan, building practical software with Python.">
+<meta property="og:url" content="https://mafia-akram.github.io/">
+<meta property="og:image" content="https://mafia-akram.github.io/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mafia Akram, BS Mathematics, CASPAM BZU Multan. Turning mathematical reasoning into working software.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Mafia Akram | Mathematics">
+<meta name="twitter:description" content="BS Mathematics student at CASPAM, BZU Multan, building practical software with Python.">
+<meta name="twitter:image" content="https://mafia-akram.github.io/og-card.png">
+<link rel="canonical" href="https://mafia-akram.github.io/">
+<meta name="theme-color" content="#f4f6fb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a1226" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1b3d'/%3E%3Ctext x='32' y='46' font-size='40' text-anchor='middle' fill='%23f2c14e'%3E%E2%88%91%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mafia Akram","url":"https://mafia-akram.github.io/","jobTitle":"BS Mathematics Student","alumniOf":{"@type":"CollegeOrUniversity","name":"Bahauddin Zakariya University, Multan"},"knowsAbout":["Mathematics","Python","Databases","Abstract Algebra"],"sameAs":["https://www.linkedin.com/in/mafia-mafia-b45269335"]}
+</script>
+<noscript><style>.rv{opacity:1!important;transform:none!important}#ask{display:none!important}</style></noscript>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6fb;--card:#fff;--ink:#0f1b3d;--mute:#4f5b7c;--line:#c3ccdf;
+  --acc:#8a5e00;--accsoft:#e8edf8;--onacc:#fff;--cell:#e8edf8;
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;box-sizing:border-box;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0a1226;--card:#111b36;--ink:#eef1f9;--mute:#a3aecb;--line:#26325e;--acc:#f2c14e;--accsoft:#1b2547;--onacc:#0a1226;--cell:#1b2547;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0a1226;--card:#111b36;--ink:#eef1f9;--mute:#a3aecb;--line:#26325e;--acc:#f2c14e;--accsoft:#1b2547;--onacc:#0a1226;--cell:#1b2547;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(46px,9vw,104px);letter-spacing:-.02em}
+h2{font-size:clamp(28px,4.6vw,44px);margin-bottom:26px;max-width:22ch}
+h3{font-size:21px;font-weight:600}
+em{font-family:var(--serif)}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:10px;top:10px;background:var(--card);padding:8px 12px;z-index:80}
+#pg{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;background:var(--acc);z-index:60}
+
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;gap:10px;height:60px}
+.logo{font:600 18px var(--serif);text-decoration:none}
+.links{display:flex;gap:2px;overflow-x:auto;margin-left:auto;scrollbar-width:none}
+.links::-webkit-scrollbar{display:none}
+.links a{font-size:13px;text-decoration:none;color:var(--mute);padding:6px 10px;border-radius:99px;white-space:nowrap}
+.links a:hover,.links a.on{color:var(--ink);background:var(--accsoft)}
+.links a.on{font-weight:600}
+@media(max-width:760px){.links{mask-image:linear-gradient(to right,#000 85%,transparent);padding-right:18px}}
+#th{display:grid;place-items:center;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;width:34px;height:34px;cursor:pointer;flex:none;font-size:15px}
+#th:hover{border-color:var(--acc)}
+
+section{padding:84px 0 10px}
+.eyebrow{font:500 13px var(--sans);color:var(--acc);margin:0 0 10px;font-weight:600}
+h2 i{color:var(--acc)}
+
+/* Hero */
+.hero{padding-top:56px;display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.hero{grid-template-columns:1.15fr .85fr}}
+.status{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--mute);margin:0 0 18px;padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+.dot{width:8px;height:8px;border-radius:50%;background:#16a34a;box-shadow:0 0 0 4px rgba(22,163,74,.18)}
+.tag{font:italic 400 clamp(20px,3vw,28px) var(--serif);color:var(--acc);margin:16px 0}
+.lead{font-size:clamp(17px,2.2vw,19px);max-width:56ch;color:var(--mute)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:99px;border:1px solid var(--ink);text-decoration:none;font:500 15px var(--sans);background:none;color:var(--ink);cursor:pointer}
+.btn.p{background:var(--ink);color:var(--bg)}
+.btn:hover,.btn:focus-visible{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.stats{display:flex;flex-wrap:wrap;gap:12px 34px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line);max-width:480px}
+.stats b{display:block;font:400 34px/1.1 var(--serif);color:var(--acc)}
+.stats span{font-size:13px;color:var(--mute)}
+
+/* Cayley table: the memorable element */
+.lab{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.lab h3{font-size:18px}
+.lab p{margin:6px 0 14px;font-size:14px;color:var(--mute)}
+.ctl{display:flex;align-items:center;gap:12px;font-size:14px;margin-bottom:14px}
+.ctl input{flex:1;accent-color:var(--acc)}
+#cay{display:grid;gap:3px;font:500 13px var(--sans);text-align:center}
+#cay div{aspect-ratio:1;display:grid;place-items:center;border-radius:6px;color:#0f1b3d;transition:outline-color .15s}
+#cay .h{background:none;color:var(--mute);font-weight:600}
+#cay .dim{opacity:.35}
+#cay .sel{outline:2px solid var(--acc)}
+#cap{margin-top:12px;font-size:13px;color:var(--mute);min-height:2.6em}
+
+/* Cards */
+.grid{display:grid;gap:14px;grid-template-columns:repeat(6,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;grid-column:span 6}
+@media(min-width:760px){.s2{grid-column:span 2}.s3{grid-column:span 3}.s4{grid-column:span 4}}
+.card p{margin:10px 0 0;color:var(--mute);font-size:15px}
+.k{font-size:13px;color:var(--acc);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}
+.chip{font-size:12.5px;padding:4px 11px;border-radius:99px;background:var(--accsoft)}
+.num{font:italic 400 16px var(--serif);color:var(--acc)}
+.steps .num{font-size:28px;display:block;margin-bottom:6px}
+.proj{margin-bottom:14px}
+.proj ul{margin:12px 0 0;padding-left:18px;color:var(--mute);font-size:15px}
+.proj li{margin:4px 0}
+.cl{display:flex;flex-wrap:wrap;gap:18px;margin-top:16px;font-size:14px;font-weight:600}
+.cl a{color:var(--acc)}
+.pimg{width:100%;display:block;border-radius:12px;border:1px solid var(--line);cursor:zoom-in;margin-top:14px;background:var(--accsoft);min-height:120px}
+.pimg.big{position:fixed;inset:0;margin:auto;width:auto;height:auto;max-width:96vw;max-height:92vh;z-index:90;cursor:zoom-out;box-shadow:0 0 0 100vmax rgba(0,0,0,.82)}
+
+/* Contact */
+.cf{display:grid;gap:8px;margin-top:14px;max-width:560px}
+.cf label{font-size:13px;color:var(--mute)}
+.cf input,.cf textarea{font:inherit;font-size:15px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.cf button{justify-self:start;margin-top:6px}
+footer{margin-top:90px;border-top:1px solid var(--line);padding:26px 0;font-size:13.5px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+footer a{color:var(--acc)}
+
+/* Ask panel */
+#ask{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50}
+#panel{display:none;position:absolute;right:0;bottom:56px;width:min(340px,calc(100vw - 32px));max-height:70vh;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.22);flex-direction:column;overflow:hidden}
+#panel.open{display:flex}
+#ph{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line);font-size:14px}
+.av{width:32px;height:32px;border-radius:50%;background:var(--acc);color:var(--onacc);display:grid;place-items:center;font:600 12px var(--sans)}
+#ph strong{flex:1}
+#ph button{border:none;background:none;color:var(--mute);cursor:pointer;font-size:16px}
+#log{padding:14px;overflow-y:auto;display:flex;flex-direction:column;gap:8px;font-size:14px;min-height:140px}
+.m{padding:9px 12px;border-radius:14px;max-width:88%;line-height:1.45}
+.m.b{background:var(--accsoft)}
+.m.u{background:var(--ink);color:var(--bg);align-self:flex-end}
+.qs{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 14px}
+.qs button{font:inherit;font-size:12.5px;padding:5px 10px;border-radius:99px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.qs button:hover{border-color:var(--acc)}
+#ab{padding:12px 18px;border-radius:99px;border:none;background:var(--acc);color:var(--onacc);font:600 14px var(--sans);cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+
+/* One orchestrated entrance + simple reveals */
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero .intro>*{animation:up .8s ease both}
+.hero .intro>*:nth-child(2){animation-delay:.08s}.hero .intro>*:nth-child(3){animation-delay:.16s}
+.hero .intro>*:nth-child(4){animation-delay:.24s}.hero .intro>*:nth-child(n+5){animation-delay:.32s}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.hero .intro>*{animation:none}
+}
+@media print{
+  header,#ask,#pg,.btns,#th,.lab{display:none!important}
+  body{font-size:11pt;background:#fff;color:#000}
+  section{padding:20px 0}.card{break-inside:avoid;border:1px solid #ccc}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:9pt}
+}
+</style>
+</head>
+<body>
+<div id="pg"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header><div class="wrap"><nav aria-label="Main">
+  <a class="logo" href="#home">Mafia.</a>
+  <div class="links">
+    <a href="#about">About</a><a href="#approach">Approach</a><a href="#skills">Skills</a><a href="#now">Now</a><a href="#projects">Projects</a><a href="#posters">Poster</a><a href="#contact">Contact</a>
+  </div>
+  <button id="th" type="button" aria-label="Toggle dark mode" title="Toggle theme">◐</button>
+</nav></div></header>
+
+<main id="main" class="wrap">
+
+<section id="home" class="hero">
+  <div class="intro">
+    <p class="status"><span class="dot" aria-hidden="true"></span>Open to internships · Multan, Pakistan</p>
+    <p class="eyebrow">BS Mathematics · CASPAM, BZU</p>
+    <h1>Mafia<br>Akram</h1>
+    <p class="tag">Turning mathematical reasoning into working software.</p>
+    <p class="lead">I bring mathematical reasoning to software, using Python and SQL to build practical, verifiable tools.</p>
+    <div class="btns">
+      <a class="btn p" href="#projects">View my work</a>
+      <button class="btn" id="open2" type="button">Ask about me</button>
+      <a class="btn" href="https://www.linkedin.com/in/mafia-mafia-b45269335" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </div>
+    <div class="stats">
+      <div><b>17</b><span>BCNF relations designed</span></div>
+      <div><b>2</b><span>Live demos</span></div>
+      <div><b>1</b><span>Research poster</span></div>
+    </div>
+  </div>
+
+  <aside class="lab rv" aria-labelledby="labt">
+    <h3 id="labt">Try it: a group table</h3>
+    <p>Addition table of the integers mod n. Hover a cell to see which pair makes it.</p>
+    <div class="ctl"><label for="n">n = <b id="nv">5</b></label><input id="n" type="range" min="2" max="9" value="5"></div>
+    <div id="cay" role="img" aria-label="Cayley table of integers modulo n"></div>
+    <div id="cap" aria-live="polite">Every row and column contains each element exactly once, a Latin square.</div>
+  </aside>
+</section>
+
+<section id="about">
+  <p class="eyebrow rv">About me</p>
+  <h2 class="rv">Mathematical foundations, <i>practical solutions.</i></h2>
+  <div class="grid">
+    <div class="card s4 rv">
+      <h3>Where mathematics meets technology</h3>
+      <p>My degree in Mathematics at <strong>CASPAM, Bahauddin Zakariya University, Multan</strong> shapes how I approach problems: define the structure, reason step by step, then build. I apply that thinking in Python and in practical software projects such as my DBMS project, a pharmacy management system.</p>
+    </div>
+    <div class="card s2 rv">
+      <span class="k">Focus</span>
+      <p style="color:var(--ink);margin-top:4px">Mathematics, Python, practical software</p>
+      <span class="k" style="display:block;margin-top:16px">Education</span>
+      <p style="color:var(--ink);margin-top:4px">BS Mathematics, CASPAM, BZU Multan</p>
+    </div>
+  </div>
+</section>
+
+<section id="approach">
+  <p class="eyebrow rv">My approach</p>
+  <h2 class="rv">Clear logic, <i>explained step by step.</i></h2>
+  <div class="grid steps">
+    <div class="card s2 rv"><span class="num">1</span><h3>Understand</h3><p>Define the problem and its rules before touching a solution.</p></div>
+    <div class="card s2 rv"><span class="num">2</span><h3>Reason</h3><p>Work through each step logically and explain why it holds.</p></div>
+    <div class="card s2 rv"><span class="num">3</span><h3>Build</h3><p>Turn the reasoning into something that works and can be checked.</p></div>
+  </div>
+</section>
+
+<section id="skills">
+  <p class="eyebrow rv">Skills</p>
+  <h2 class="rv">Tools I <i>work with.</i></h2>
+  <div class="grid">
+    <div class="card s2 rv"><h3>Mathematics</h3><div class="chips"><span class="chip">Abstract Algebra</span><span class="chip">Linear Algebra</span></div></div>
+    <div class="card s2 rv"><h3>Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">HTML / CSS</span><span class="chip">JavaScript</span></div></div>
+    <div class="card s2 rv"><h3>Databases</h3><div class="chips"><span class="chip">BCNF</span><span class="chip">SQLite</span><span class="chip">PostgreSQL</span><span class="chip">Triggers</span></div></div>
+  </div>
+</section>
+
+<section id="now">
+  <p class="eyebrow rv">Now</p>
+  <h2 class="rv">What I'm <i>focused on.</i></h2>
+  <div class="grid">
+    <div class="card s2 rv"><h3>Building</h3><p>Group Explorer v2, adding subgroup lattices and a live Cayley table generator.</p></div>
+    <div class="card s2 rv"><h3>Learning</h3><p>PostgreSQL indexing strategies and query plan analysis for real-world workloads.</p></div>
+    <div class="card s2 rv"><h3>Reading</h3><p>Fraleigh &amp; Brand, <em>A First Course in Abstract Algebra</em>, Chapter 6 (cyclic groups).</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <p class="eyebrow rv">Featured work</p>
+  <h2 class="rv">Featured <i>projects.</i></h2>
+
+  <article class="card proj rv">
+    <span class="num">DBMS project</span>
+    <h3 style="margin-top:6px">Pharmaceutical Management System (PharmaFlow PMS)</h3>
+    <img class="pimg" src="assets/pharmaflow-dashboard.jpg" width="1200" height="700" alt="PharmaFlow PMS dashboard showing batch inventory, low-stock alerts, and sales analytics" loading="lazy" decoding="async">
+    <p>A pharmacy system for Pakistan built on a normalized relational database. It covers point-of-sale billing, batch-wise inventory, prescriptions, supplier price quotes and analytics.</p>
+    <ul>
+      <li>17 decomposed relations in BCNF, with keys and referential integrity</li>
+      <li>Triggers and constraints block expired batches, prices above the DRAP MRP, negative stock, and controlled drugs sold without a prescription</li>
+      <li>Sales complete as atomic transactions with automatic batch stock deduction</li>
+      <li>SQL views for expiring batches, cheapest supplier, low stock and profit margins, with Admin, Pharmacist and Cashier roles</li>
+    </ul>
+    <div class="chips"><span class="chip">DBMS</span><span class="chip">BCNF</span><span class="chip">SQL</span><span class="chip">SQLite / PostgreSQL</span><span class="chip">PythonAnywhere</span></div>
+    <div class="cl"><a href="https://pharmacyadmin2026.pythonanywhere.com" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div>
+  </article>
+
+  <article class="card proj rv">
+    <span class="num">Abstract Algebra project</span>
+    <h3 style="margin-top:6px">Group Explorer: Groups of Fraleigh's Abstract Algebra</h3>
+    <img class="pimg" src="assets/group-explorer.jpg" width="1200" height="700" alt="Group Explorer interface showing filterable groups, definitions, and a live abelian group explorer" loading="lazy" decoding="async">
+    <p>An interactive web page for studying every group and topic in Fraleigh and Brand's <em>A First Course in Abstract Algebra</em> (8th edition). It turns textbook material into something you can explore.</p>
+    <ul>
+      <li>A filterable list of every group (abelian, cyclic, dihedral, permutation and more) with definitions</li>
+      <li>Live explorers for abelian, permutation and dihedral groups</li>
+    </ul>
+    <div class="chips"><span class="chip">Abstract Algebra</span><span class="chip">Group Theory</span><span class="chip">Interactive web page</span></div>
+    <!-- TODO: replace # with your Group Explorer live demo URL -->
+    <div class="cl"><a href="#" target="_blank" rel="noopener noreferrer">Live demo ↗</a></div>
+  </article>
+</section>
+
+<section id="posters">
+  <p class="eyebrow rv">Research</p>
+  <h2 class="rv">Research <i>poster.</i></h2>
+  <article class="card proj rv">
+    <!-- TODO: replace with your poster title, image and description -->
+    <h3>Your poster title here</h3>
+    <img class="pimg" src="assets/poster.jpg" width="1200" height="800" alt="Research poster by Mafia Akram" loading="lazy" decoding="async">
+    <p>Add a two-sentence summary: the question you asked, and what you found. Click the image to enlarge it.</p>
+  </article>
+</section>
+
+<section id="contact">
+  <p class="eyebrow rv">Contact</p>
+  <h2 class="rv">Let's <i>talk.</i></h2>
+  <div class="card rv">
+    <p style="margin-top:0">I'm looking for internships where I can combine mathematics with Python and databases. Write to me below, or find me on <a href="https://www.linkedin.com/in/mafia-mafia-b45269335" target="_blank" rel="noopener noreferrer" style="color:var(--acc);font-weight:600">LinkedIn</a>.</p>
+    <!-- TODO: replace YOUR_EMAIL@example.com with your real email address -->
+    <form class="cf" id="cf" data-to="YOUR_EMAIL@example.com">
+      <label for="fn">Your name</label><input id="fn" name="name" autocomplete="name" required>
+      <label for="fe">Your email</label><input id="fe" name="email" type="email" autocomplete="email" required>
+      <label for="fm">Message</label><textarea id="fm" name="msg" rows="4" required></textarea>
+      <button class="btn p" type="submit">Send message</button>
+      <span id="fs" role="status" style="font-size:13px;color:var(--mute)"></span>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>© <span id="yr">2026</span> Mafia Akram · Multan, Pakistan</span>
+  <span><a href="#home">Back to top ↑</a></span>
+</div></footer>
+
+<div id="ask">
+  <div id="panel" role="dialog" aria-label="Ask about Mafia">
+    <div id="ph"><span class="av" aria-hidden="true">MA</span><strong>Ask about Mafia</strong><button id="x" type="button" aria-label="Close">✕</button></div>
+    <div id="log" aria-live="polite"><div class="m b">Hi! Pick a question below.</div></div>
+    <div class="qs" id="qs"></div>
+  </div>
+  <button id="ab" type="button" aria-expanded="false">Ask about me</button>
+</div>
+
+<script>
+(function(){
+  var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
+  var root=document.documentElement;
+  $('#yr').textContent=new Date().getFullYear();
+
+  /* Theme */
+  var th=$('#th');
+  try{var s=localStorage.getItem('theme');if(s)root.setAttribute('data-theme',s)}catch(e){}
+  th.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')?root.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+    var next=dark?'light':'dark';root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next)}catch(e){}
+  });
+
+  /* Reveal + active nav + progress */
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  $$('.rv').forEach(function(el){io.observe(el)});
+  var links=$$('.links a'),secs=links.map(function(a){return $(a.getAttribute('href'))});
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-40% 0px -55% 0px'});
+  secs.forEach(function(s){s&&so.observe(s)});
+  var pg=$('#pg');
+  addEventListener('scroll',function(){var h=root.scrollHeight-innerHeight;pg.style.width=(h>0?scrollY/h*100:0)+'%'},{passive:true});
+
+  /* Cayley table of Z_n */
+  var cay=$('#cay'),nr=$('#n'),nv=$('#nv'),cap=$('#cap');
+  function draw(){
+    var n=+nr.value;nv.textContent=n;cay.style.gridTemplateColumns='repeat('+(n+1)+',1fr)';
+    var h='<div class="h">+</div>',i,j;
+    for(j=0;j<n;j++)h+='<div class="h">'+j+'</div>';
+    for(i=0;i<n;i++){h+='<div class="h">'+i+'</div>';
+      for(j=0;j<n;j++){var v=(i+j)%n;h+='<div data-i="'+i+'" data-j="'+j+'" data-v="'+v+'" style="background:hsl('+(v*360/n+30)+',70%,'+(n>7?78:76)+'%)">'+v+'</div>'}}
+    cay.innerHTML=h;
+  }
+  nr.addEventListener('input',draw);draw();
+  var base=cap.textContent;
+  cay.addEventListener('mouseover',function(e){
+    var t=e.target;if(!t.dataset||t.dataset.v===undefined)return;
+    $$('#cay div').forEach(function(c){c.classList.toggle('sel',c.dataset.v===t.dataset.v);c.classList.toggle('dim',c.dataset.v!==undefined&&c.dataset.v!==t.dataset.v)});
+    cap.textContent=t.dataset.i+' + '+t.dataset.j+' ≡ '+t.dataset.v+' (mod '+nr.value+'). Every '+t.dataset.v+' in the table is highlighted.';
+  });
+  cay.addEventListener('mouseleave',function(){$$('#cay div').forEach(function(c){c.classList.remove('sel','dim')});cap.textContent=base});
+
+  /* Image zoom */
+  $$('.pimg').forEach(function(im){
+    im.addEventListener('click',function(){im.classList.toggle('big')});
+    im.addEventListener('error',function(){im.style.display='none'});
+  });
+  addEventListener('keydown',function(e){if(e.key==='Escape'){$$('.pimg.big').forEach(function(i){i.classList.remove('big')});close()}});
+
+  /* Ask panel (answers are written in advance, nothing is sent anywhere) */
+  var QA=[
+    ['What are you studying?','I\'m doing a BS in Mathematics at CASPAM, Bahauddin Zakariya University, Multan.'],
+    ['What tools do you use?','Python, SQL, HTML/CSS and JavaScript, with SQLite and PostgreSQL for databases.'],
+    ['Tell me about PharmaFlow','It\'s my DBMS project: a pharmacy system with 17 BCNF relations, triggers for safety rules, atomic sales and role-based access. There\'s a live demo in the Projects section.'],
+    ['What is Group Explorer?','An interactive page for studying the groups in Fraleigh and Brand\'s abstract algebra textbook, with live explorers for abelian, permutation and dihedral groups.'],
+    ['Are you open to work?','Yes, I\'m open to internships. Use the contact form or LinkedIn.']
+  ];
+  var panel=$('#panel'),ab=$('#ab'),log=$('#log'),qs=$('#qs');
+  QA.forEach(function(q,i){var b=document.createElement('button');b.type='button';b.textContent=q[0];b.onclick=function(){
+    add('u',q[0]);setTimeout(function(){add('b',q[1])},250)};qs.appendChild(b)});
+  function add(c,t){var d=document.createElement('div');d.className='m '+c;d.textContent=t;log.appendChild(d);log.scrollTop=log.scrollHeight}
+  function open(){panel.classList.add('open');ab.setAttribute('aria-expanded','true')}
+  function close(){panel.classList.remove('open');ab.setAttribute('aria-expanded','false')}
+  ab.onclick=function(){panel.classList.contains('open')?close():open()};
+  $('#x').onclick=close;$('#open2').onclick=open;
+
+  /* Contact form: opens the visitor's email app (static site, no server needed) */
+  $('#cf').addEventListener('submit',function(e){
+    e.preventDefault();var f=e.target,to=f.dataset.to;
+    var body='From: '+f.name.value+' ('+f.email.value+')\n\n'+f.msg.value;
+    location.href='mailto:'+to+'?subject='+encodeURIComponent('Portfolio message from '+f.name.value)+'&body='+encodeURIComponent(body);
+    $('#fs').textContent='Opening your email app. If nothing opens, write to '+to+'.';
+  });
+})();
+</script>
+</body>
+</html>
